@@ -1,0 +1,59 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<title>Learning HTML Forms by Meer Sadaf Naeem</title>
+</head>
+
+<body>
+<!-- Exploring some more elements of Form such as drop down menus and radio buttons-->
+<h1> Feedback form </h1>
+
+Please fill out the form to help us improve our site.
+
+<form action="action.html" method="post">
+<!--Text field-->
+<p>Name: <input name="name" type="text" size="30" maxlength="20"  /></p>
+<p>E-mail Address:<input name="email" type="text" size="30"  /></p>
+
+<!--Textarea-->
+<p>Comments:<textarea name="comments" rows="4" cols="36"> If you write text between the beignning & ending tag of textarea, it will appear in the textarea </textarea></p>
+
+
+<!--Checkboxes-->
+<p>Things you liked about our site:
+Site design <input name="criteria" type="checkbox" value="design" />
+Ease of use <input name="criteria" type="checkbox" value="ease" />
+Links<input name="criteria" type="checkbox" value="links" />
+graphics<input name="criteria" type="checkbox" value="graphics" /></p>
+
+
+<!--Radio buttons-->
+<p> How did you get to our site?<br />
+<input name="way" type="radio" value="search engine" checked="checked" />Search Engine<br />
+<input name="way" type="radio" value="links"/>Links from another site<br />
+<input name="way" type="radio" value="book"/>Reference in a book</p>
+
+<!--Drop Down menu-->
+<p>Rate our site (1-10):
+<select name="rating">
+<option > Amazing:-)
+<option>10
+<option>9
+<option>8
+<option>7
+<option>6
+<option>5
+<option>4
+<option>3
+<option>2
+<option>1
+<option>Boring:-(
+</select></p>
+
+<!--Submit & Reset buttons-->
+<input type="submit" value="Submit your form entries" />
+<input type="reset" value="Clear your form entries" />
+</form>
+</body>
+</html>

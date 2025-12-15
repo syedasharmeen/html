@@ -1,0 +1,414 @@
+<!doctype html>
+<html>
+<head>
+<title>
+  Youtube Iframes...
+</title>
+<link rel="icon" type="image/png" href="icon.png"/>
+<style>
+*{
+padding:0px;
+margin:0px;
+}
+header{
+width:1310px;
+height:50px;
+background-color:white;
+}
+.w{
+height:90px;
+width:150px;
+margin-left:18px;
+margin-top:-22px;
+float:left;
+}
+.q{
+width:580px;
+height:30px;
+margin-left:60px;
+margin-top:10px;
+font-size:16px;
+float:left;
+}
+
+.r{
+width:22px;
+height:24px;
+z-index:1100;
+position:absolute;
+margin-left:20px;
+margin-top:13px;
+}
+.t{
+width:55px;
+height:28px;
+margin-left:310px;
+margin-top:11px;
+text-align:center;
+font-size:12px;
+background-color:#e5e4e2;
+border-radius:6px;
+}
+.y{
+height:29px;
+width:55px;
+margin-left:10px;
+text-align:center;
+font-size:12px;
+background-color:#2B65EC;
+color:white;
+border-radius:6px;
+margin-top:-2px;
+}
+.u{
+height:360px;
+width:640px;
+margin-top:18px;
+margin-left:100px;
+background-color:black;
+}
+.i{
+height:180px;
+width:640px;
+margin-top:10px;
+margin-left:100px;
+background-color:white;
+}
+.o{
+height:150px;
+width:640px;
+margin-top:10px;
+margin-left:100px;
+background-color:white;
+margin-bottom:20px;
+float:left;
+}
+.p{
+height:710px;
+width:420px;
+margin-top:-550px;
+background-color:white;
+float:left;
+margin-left:10px;
+}
+.g{
+height:70px;
+width:130px;
+margin-left:15px;
+margin-top:20px;
+border-bottom:2px solid black;
+float:left;
+}
+.s{
+float:left;
+margin-left:15px;
+margin-top:27px;
+color:black;
+text-decoration:none;
+}
+.f{
+height:70px;
+width:130px;
+margin-left:-144px;
+margin-top:60px;
+border-bottom:2px solid black;
+float:left;
+}
+.d{
+float:left;
+margin-top:-80px;
+margin-left:162px;
+}
+.h{
+height:70px;
+width:130px;
+margin-left:-144px;
+margin-top:75px;
+border-bottom:2px solid black;
+float:left;
+}
+.j{
+float:left;
+margin-top:-80px;
+margin-left:162px;
+}
+.k{
+height:70px;
+width:130px;
+margin-left:-144px;
+margin-top:76px;
+border-bottom:2px solid black;
+float:left;
+}
+.l{
+float:left;
+margin-top:-80px;
+margin-left:162px;
+}
+.z{
+height:70px;
+width:130px;
+margin-left:-144px;
+margin-top:76px;
+border-bottom:2px solid black;
+float:left;
+}
+.x{
+float:left;
+margin-top:-80px;
+margin-left:162px;
+}
+.c{
+height:70px;
+width:130px;
+margin-left:-144px;
+margin-top:76px;
+border-bottom:2px solid black;
+float:left;
+}
+.v{
+float:left;
+margin-top:-80px;
+margin-left:162px;
+}
+.we{
+height:70px;
+width:130px;
+margin-left:-144px;
+margin-top:76px;
+border-bottom:2px solid black;
+float:left;
+}
+.are{
+float:left;
+margin-top:-80px;
+margin-left:162px;
+}
+.b{
+height:70px;
+width:130px;
+margin-left:-144px;
+margin-top:76px;
+border-bottom:2px solid black;
+float:left;
+}
+.n{
+float:left;
+margin-top:-80px;
+margin-left:162px;
+}
+a{
+text-decoration:none;
+color:black;
+font-size:15px;
+font-family:Roboto,arial,sans-serif;;
+font-weight:bold;
+}
+a:hover{
+color:dodgerblue;
+}
+.m{
+background-color:white;
+width:1310px;
+height:150px;
+margin-top:190px;
+}
+h1{
+font-family:Roboto,arial,sans-serif;;
+font-weight:normal;
+color:black;
+font-size:25px;
+margin-left:20px;
+padding-top:15px;
+}
+.as{
+height:62px;
+width:82px;
+margin-left:20px;
+margin-top:11px;
+}
+.uv{
+height:30px;
+width:95px;
+float:left;
+margin-left:110px;
+margin-top:-35px;
+}
+.ad{
+color:black;
+text-decoration:none;
+font-size:15px;
+margin-right:450px;
+margin-top:20px;
+float:right;
+}
+.ad:hover{
+color:dodgerblue;
+text-decoration:underline;
+}
+.ate{
+margin-left:20px;
+margin-right:20px;
+margin-top:12px;
+color:silver;
+}
+.of{
+height:20px;
+width:20px;
+margin-top:8px;
+margin-left:18px;
+float:left;
+}
+.del{
+color:gray;
+font-size:15px;
+margin-left:9px;
+margin-top:9px;
+font-family:Roboto,arial,sans-serif;;
+font-weight:bold;
+letter-spacing:-1px;
+float:left;
+}
+.first{
+height:20px;
+width:20px;
+margin-left:40px;
+margin-top:9px;
+float:left;
+}
+.second{
+color:gray;
+font-size:15px;
+margin-left:3px;
+margin-top:12px;
+font-family:Roboto,arial,sans-serif;;
+font-weight:bold;
+float:left;
+}
+.third{
+height:40px;
+width:40px;
+margin-left:30px;
+margin-top:1px;
+float:left;
+}
+.four{
+font-size:15px;
+margin-left:5px;
+margin-top:12px;
+font-family:Roboto,arial,sans-serif;;
+font-weight:bold;
+float:left;
+color:gray;
+}
+.tea{
+height:35px;
+width:45px;
+margin-left:220px;
+float:left;
+}
+.dog{
+height:30px;
+width:42px;
+margin-left:18px;
+margin-top:6px;
+}
+.call{
+font-family:Roboto,arial,sans-serif;
+font-weight:bold;
+font-size:15px;
+margin-top:15px;
+margin-left:14px;
+}
+.see{
+font-size:13px;
+margin-top:10px;
+margin-left:14px;
+font-family:Roboto,arial,sans-serif;
+line-height:17px;
+}
+.wq{
+margin-left:13px;
+margin-right:14px;
+margin-top:20px;
+}
+.not{
+font-family:Roboto,arial,sans-serif;
+margin-top:9px;
+font-size:12px;
+font-weight:bold;
+}
+.e{
+height:28px;
+width:60px;
+background:Gainsboro;
+margin-left:640px;
+outline:none;
+float:left;
+margin-top:-30px;
+border:solid 1px grey;
+}
+.two{
+height:25px;
+width:21px;
+margin-left:18px;
+margin-top:2px;
+}
+</style>
+</head>
+<body bgcolor="#E5E4E2">
+<header> <img class="w" src="youtube.png"/>
+<input class="q" type="search" name="search" placeholder="  Search"/>
+<div class="e"><img class="two" src="search.png"/></div>
+<input class="t" type="button" value="Upload"/>
+<input class="y" type="button" value="Sign in"/>
+</header>
+<div class="u"><iframe src="" width="640px" height="360px"  name="Motu Patlu"> </iframe>
+ </div>
+<div class="i"> <h1>Motu Patlu Cartoons Series..</h1>
+<img class="as" src="icon..jpg"/><a class="ad" href="https://www.youtube.com/channel/UC8JUXLtzs6EIbIav0tTeZZQ">Motu Patlu</a>
+<img class="uv" src="subscribe.png"/>
+<hr class="ate"></hr>
+<img class="of" src="add to.png"/>  <p class="del">Add to</p>
+<img class="first" src="share.png"/> <p class="second">&nbsp;&nbsp;Share</p>
+<img class="third" src="more.png"/> <p class="four">More</p>
+<img class="tea" src="like.png"/>
+<img class="dog" src="unlike.png"/>
+</div>
+<div class="o"><p class="call">Published on May, 16, 2016</p>
+<p class="see">Motu acts depressed to see how far his friends can go in order to cheer him up. And starts demanding <br>unusual things, everyone try to fulfill his wish only to land in more trouble. What will his friends do when<br> they find out the truth?? Watch to find out.... </p>
+<hr class="wq"></hr><div class="not"><center>SHOW MORE</center></div>
+</div>
+<div class="p">
+<a href="https://www.youtube.com/embed/DyaBBTqR584" target="Motu Patlu"><img class="g" src="motu.jpg"></a>
+<a href="https://www.youtube.com/embed/DyaBBTqR584"  target="Motu Patlu"><p class="s"> Saccha Mann - Motu Patlu </a><br>Wow kidz
+
+<a href="https://www.youtube.com/embed/y8L5Is6y2mA" target="Motu Patlu"><img class="f" src="watch.jpg"></a>
+<a href="https://www.youtube.com/embed/y8L5Is6y2mA"  target="Motu Patlu"><p class="d"> Magical Wrist Watch - Motu Patlu </a> <br> Wow Kidz 
+
+<a href="https://www.youtube.com/embed/0_hN3IH83WQ" target="Motu Patlu"><img class="h" src="meal.jpg"></a>
+<a href="https://www.youtube.com/embed/0_hN3IH83WQ"  target="Motu Patlu"><p class="j">  Meals On Wheel - Motu Patlu </a><br> Wow Kidz 
+
+<a href="https://www.youtube.com/embed/UNjBwKd-vTE" target="Motu Patlu"><img class="k" src="alien.jpg"></a>
+<a href="https://www.youtube.com/embed/UNjBwKd-vTE"  target="Motu Patlu"><p class="l"> Glass Man Alien - Motu Patlu </a> <br> Wow Kidz 
+ 
+<a href="https://www.youtube.com/embed/zUDsarEqx3A" target="Motu Patlu"><img class="z" src="john.jpg"></a>
+<a href="https://www.youtube.com/embed/zUDsarEqx3A"  target="Motu Patlu"><p class="x"> John Ka Challenge - Motu Patlu  </a><br> Wow Kidz 
+ 
+<a href="https://www.youtube.com/embed/fEPPgfFnBQQ" target="Motu Patlu"><img class="c" src="jhony.jpg"></a>
+<a href="https://www.youtube.com/embed/fEPPgfFnBQQ"  target="Motu Patlu"><p class="v">  John The Alien - Motu Patlu</a> <br> Wow Kidz 
+ 
+<a href="https://www.youtube.com/embed/Dz39gpfcoWU" target="Motu Patlu"><img class="b" src="Patlu.jpeg"></a>
+<a href="https://www.youtube.com/embed/Dz39gpfcoWU"  target="Motu Patlu"><p class="n"> Inspector Patlu - Motu Patlu </a> <br> Wow Kidz 
+
+<a href="https://www.youtube.com/embed/7IqxbXipshA" target="Motu Patlu"><img class="we" src="salletlite.jpg"></a>
+<a href="https://www.youtube.com/embed/7IqxbXipshA"  target="Motu Patlu"><p class="are"> Satellite patlu - Motu Patlu </a> <br> Wow Kidz
+
+  
+ </div>
+
+
+
+
+</body>
+</html>

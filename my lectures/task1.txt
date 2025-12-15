@@ -1,0 +1,31 @@
+<!doctype html>
+<html>
+<head>
+<title>
+HTML Task
+</title>
+</head>
+<body style="background-color:yellow">
+<h1 style="color:red;text-align:center">My First Webpage</h1>
+<h2 style="color:green; text-align:center"><del>In HTML 4.0</del><ins>In HTML5</ins></h2>
+<hr/>
+<p>This webpage is divided into a minimum of <b>4<sup>th</sup></b> areas,
+<br/> with a minimum of one of the areas having subordinate pages as wll.
+<p style="color:orange; text-size:30px"><u>The main areas are:</u></p>
+
+<h3 style="color:red">For Educators</h3>
+
+<ol type="a">
+<li>Field Test</li>
+<li>Practice and Pilot Tests</li>
+<li>Sample Items and Performance Tasks</li>
+<ul type="square">
+<li>Content Specifications</li>
+<li>Item Specification</li>
+<li>Considerations, Style Guide, etc
+</ul>
+<li> Achievement Level Descriptors and College Content Readliness</li>
+</ol>
+
+</body>
+</html>

@@ -1,0 +1,31 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<title>Learning HTML Forms by Meer Sadaf Naeem</title>
+</head>
+
+<body>
+<!-- Exploring some more elements of Form such as textarea , drop down menus and checkboxes-->
+<h1> Feedback form </h1>
+
+Please fill out the form to help us improve our site.
+
+<form action="action.html" method="post">
+
+<p>Name: <input name="name" type="text" size="30" maxlength="20"  /></p>
+<p>Comments:<textarea name="comments" rows="4" cols="10"> If you write text between the beignning & ending tag of textarea, it will appear in the textarea </textarea></p>
+<p>E-mail Address:<input name="email" type="text" size="30"  /></p>
+
+<p>Things you liked about our site:
+Site design <input name="criteria" type="checkbox" value="design" />
+Ease of use <input name="criteria" type="checkbox" value="ease" />
+Links<input name="criteria" type="checkbox" value="links" />
+graphics<input name="criteria" type="checkbox" value="graphics" /></p>
+
+
+<input type="submit" value="Submit your form entries" />
+<input type="reset" value="Clear your form entries" />
+</form>
+</body>
+</html>
